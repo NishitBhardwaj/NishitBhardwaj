@@ -14,8 +14,7 @@
 
 # 🌐 My Platforms
 
-🚀 **Company**  
-https://aethryn-technologies.vercel.app/
+
 
 🌍 **Portfolio**  
 https://my-portfolio-rho-topaz-34.vercel.app/
